@@ -1,9 +1,10 @@
 # Text:
 * force_lowercase
-  Change this between X and Y if you want to accomplish Z
-
+  * Change this between X and Y if you want to accomplish Z
 * expand_abbreviations
+  * Change this between X and Y if you want to accomplish Z
 * use_cmudict
+  * Change this between X and Y if you want to accomplish Z
 
 # Audio:
 * num_mels
