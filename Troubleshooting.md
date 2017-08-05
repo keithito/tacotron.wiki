@@ -2,3 +2,11 @@
 1. Solution
 1. Solution
 1. Solution
+
+# How do I interpret the tensorboard output and conclude how to improve my settings and input data?
+1. Solution
+1. Solution
+1. Solution
+
+# I get an OOM error, what to do?
+Reduce the batch_size in hparams.py
