@@ -1,1 +1,9 @@
-If you have any thoughts on finding training data, recording your own datasets, or preparing existing datasets for use in training a model, please add them here.
+# How much data you need to get a good model
+
+Share your experiences about the amount of steps necessary to get a reasonable model.
+
+# Audio files
+
+* Length(?)
+* Total amount(?)
+* 16 Bit, Mono, 22050 Hz
