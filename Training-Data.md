@@ -1,1 +1,1 @@
-If you have any thoughts or insights on training data, please add them here.
+If you have any thoughts on finding training data, recording your own datasets, or preparing existing datasets for use in training a model, please add them here.
