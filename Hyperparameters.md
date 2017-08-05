@@ -1,6 +1,6 @@
 # Text:
 * force_lowercase
-Change this between X and Y if you want to accomplish Z
+  Change this between X and Y if you want to accomplish Z
 
 * expand_abbreviations
 * use_cmudict
