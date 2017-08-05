@@ -4,6 +4,9 @@ Share your experiences about the amount of steps necessary to get a reasonable m
 
 # Audio files
 
-* Length(?)
-* Total amount(?)
+* Length?
+* Total amount?
+* Total length?
 * 16 Bit, Mono, 22050 Hz
+* Volume? 
+* Background noises?
