@@ -1,1 +1,0 @@
-Share your experiences about the amount of steps necessary to get a reasonable model.
